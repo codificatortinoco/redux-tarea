@@ -1,0 +1,100 @@
+.notesLayout {
+  display: grid;
+  grid-template-columns: 320px 1fr;
+  gap: 24px;
+  padding: 32px;
+  box-sizing: border-box;
+  text-align: left;
+}
+
+.notesInfo {
+  padding: 16px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--social-bg);
+  height: fit-content;
+}
+
+.notesMain h1 {
+  margin: 0 0 20px;
+}
+
+.notesForm {
+  display: grid;
+  gap: 12px;
+  padding: 16px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+}
+
+.notesForm input,
+.notesForm textarea {
+  font: inherit;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--bg);
+  color: var(--text-h);
+  box-sizing: border-box;
+}
+
+.notesForm textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+.notesForm button {
+  justify-self: start;
+  font: inherit;
+  padding: 10px 14px;
+  border-radius: 8px;
+  border: 1px solid var(--accent-border);
+  color: var(--text-h);
+  background: var(--accent-bg);
+  cursor: pointer;
+}
+
+.notesList {
+  margin-top: 16px;
+  display: grid;
+  gap: 12px;
+}
+
+.noteCard {
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 14px 16px;
+}
+
+.noteHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.noteTitle {
+  margin: 0;
+  font-size: 18px;
+}
+
+.noteHeader button {
+  font: inherit;
+  padding: 8px 10px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: transparent;
+  color: var(--text-h);
+  cursor: pointer;
+}
+
+.noteDescription {
+  margin: 10px 0 0;
+}
+
+@media (max-width: 900px) {
+  .notesLayout {
+    grid-template-columns: 1fr;
+    padding: 20px;
+  }
+}
